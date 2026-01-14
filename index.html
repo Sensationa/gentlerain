@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gentlerain - AI Skill Training Platform</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js"></script>
+
+</head>
+<body>
+<!-- Navigation -->
+<nav id="navbar">
+  <a href="#home" class="logo">gentlerain</a>
+  <ul class="nav-center">
+    <li><a href="#product">Product</a></li>
+    <li><a href="#concept">Concept</a></li>
+    <li><a href="#business">For Business</a></li>
+    <li><a href="#partners">Partners</a></li>
+  </ul>
+  <div class="nav-buttons">
+    <a href="#signup" class="btn-secondary">Sign Up</a>
+    <a href="#login" class="btn-primary">Log In</a>
+  </div>
+  <div class="mobile-menu-btn" id="mobileMenuBtn">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- Mobile Navigation -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#product">Product</a>
+  <a href="#concept">Concept</a>
+  <a href="#business">For Business</a>
+  <a href="#partners">Partners</a>
+  <a href="#signup" class="btn-secondary">Sign Up</a>
+  <a href="#login" class="btn-primary">Log In</a>
+</div>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="gradient-bg">
+    <div class="gradient-blob blob1"></div>
+    <div class="gradient-blob blob2"></div>
+  </div>
+
+  <div class="hero-logo">
+    <svg viewBox="0 0 200 200">
+      <circle class="logo-circle" cx="100" cy="100" r="80"/>
+      <circle class="logo-circle" cx="100" cy="100" r="60" style="animation-direction: reverse;"/>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <h1>
+      Leverage AI to grow valuable skills through<br>
+      <span class="hero-gradient-text">immersive realistic role play scenarios</span>
+    </h1>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary btn-large">Contact Sales</a>
+      <a href="#trial" class="btn-secondary btn-large">Free Trial</a>
+    </div>
+  </div>
+</section>
+
+<!-- Rotating Words Section -->
+<section class="rotating-section" id="product">
+  <div class="rotating-word-container">
+    <span class="rotating-word" id="rotatingWord">Practice</span>
+  </div>
+</section>
+
+<!-- Animated Cards Section -->
+<section class="cards-section">
+  <div class="cards-grid">
+    <div class="animated-card fade-in">
+      <div class="card-image"></div>
+      <div>
+        <h3 class="card-title">Practice</h3>
+        <p class="card-description">Practice one scene at a time through the immersive story of a fictional company</p>
+      </div>
+    </div>
+    <div class="animated-card fade-in">
+      <div class="card-image"></div>
+      <div>
+        <h3 class="card-title">Upskill</h3>
+        <p class="card-description">Upskill by nailing true-to-life challenging work situations</p>
+      </div>
+    </div>
+    <div class="animated-card fade-in">
+      <div class="card-image"></div>
+      <div>
+        <h3 class="card-title">Play</h3>
+        <p class="card-description">Play with your co-worker in multiplayer mode</p>
+      </div>
+    </div>
+    <div class="animated-card fade-in">
+      <div class="card-image"></div>
+      <div>
+        <h3 class="card-title">Improve</h3>
+        <p class="card-description">Improve with tailored feedback through an adaptive experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Carousel -->
+<section class="skills-carousel" id="concept">
+  <h2 class="skills-title">practice your</h2>
+  <div class="carousel-wrapper">
+    <div class="carousel-track">
+      <div class="skill-tag">innovation</div>
+      <div class="skill-tag">leadership</div>
+      <div class="skill-tag">project management</div>
+      <div class="skill-tag">passion</div>
+      <div class="skill-tag">sales</div>
+      <div class="skill-tag">DEI</div>
+      <div class="skill-tag">finance</div>
+      <div class="skill-tag">recruiting</div>
+      <div class="skill-tag">marketing</div>
+      <div class="skill-tag">product launch</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="skill-tag">innovation</div>
+      <div class="skill-tag">leadership</div>
+      <div class="skill-tag">project management</div>
+      <div class="skill-tag">passion</div>
+      <div class="skill-tag">sales</div>
+      <div class="skill-tag">DEI</div>
+      <div class="skill-tag">finance</div>
+      <div class="skill-tag">recruiting</div>
+      <div class="skill-tag">marketing</div>
+      <div class="skill-tag">product launch</div>
+    </div>
+  </div>
+</section>
+
+<!-- Horizontal Scroll Section -->
+<section class="horizontal-scroll">
+  <div class="scroll-container">
+    <div class="scroll-item">
+      <div class="scroll-content">
+        <h2>You are a <span class="highlight">hero</span></h2>
+        <p>Going through challenges</p>
+      </div>
+    </div>
+    <div class="scroll-item">
+      <div class="scroll-content">
+        <h2>Learning from <span class="highlight">feedback</span></h2>
+        <p>Enjoying the immersive story</p>
+      </div>
+    </div>
+    <div class="scroll-item">
+      <div class="scroll-content">
+        <h2>Practicing your <span class="highlight">skills</span></h2>
+        <p>In realistic scenarios</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Video Section -->
+<section class="video-section fade-in">
+  <div class="video-container">
+    <div class="video-placeholder">🎬</div>
+    <div class="video-text">
+      <h2>Fancy Much?</h2>
+      <p>Leverage AI to grow valuable skills through immersive realistic role play scenarios</p>
+      <a href="#try" class="btn-primary btn-large" style="display: inline-block; margin-top: 2rem;">Try now</a>
+    </div>
+  </div>
+</section>
+
+<!-- Business Section -->
+<section class="business-section" id="business">
+  <h2 class="business-title">Your own Gentlerain<br><span style="color: var(--orange);">For businesses</span></h2>
+  <div class="business-cards">
+    <div class="business-card fade-in">
+      <h3>Personalized</h3>
+      <p>Curate skills & build custom role-plays in our AI studio</p>
+    </div>
+    <div class="business-card fade-in">
+      <h3>Private</h3>
+      <p>For your users only</p>
+    </div>
+    <div class="business-card fade-in">
+      <h3>Branded</h3>
+      <p>Fully personalized to your brand</p>
+    </div>
+    <div class="business-card fade-in">
+      <h3>Integrated</h3>
+      <p>Send skills data to your LMS and HCM systems</p>
+    </div>
+  </div>
+</section>
+
+<!-- Partners Section -->
+<section class="business-section" id="partners" style="padding-top: 2rem;">
+  <h2 class="business-title">Partner with us</h2>
+  <p style="text-align: center; font-size: 1.2rem; color: rgba(255,255,255,0.7); max-width: 700px; margin: 0 auto 3rem;">You're a leader, a coach or an author: what if you could generate a new revenue line on Gentlerain?</p>
+  <div style="text-align: center;">
+    <a href="#partner" class="btn-primary btn-large">Let's partner</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Website navigation</h4>
+      <ul class="footer-links">
+        <li><a href="#product"><span>Powerful AI</span><span class="link-subtitle">Product</span></a></li>
+        <li><a href="#business"><span>train your teams</span><span class="link-subtitle">For Business</span></a></li>
+        <li><a href="#concept"><span>Our soul</span><span class="link-subtitle">Concept</span></a></li>
+        <li><a href="#partners"><span>join our venture</span><span class="link-subtitle">Partners</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Our platform</h4>
+      <ul class="footer-links">
+        <li><a href="#try"><span>Without account</span><span class="link-subtitle">Try now</span></a></li>
+        <li><a href="#signup"><span>for long-term relationships</span><span class="link-subtitle">Sign Up</span></a></li>
+        <li><a href="#login"><span>Glad to see you again</span><span class="link-subtitle">Login</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Bonus track</h4>
+      <ul class="footer-links">
+        <li><a href="#why"><span>but why</span><span class="link-subtitle">Why Gentlerain</span></a></li>
+        <li><a href="#team"><span>curious</span><span class="link-subtitle">Who did this?!</span></a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>legal Information</h4>
+      <ul class="footer-links">
+        <li><a href="#terms"><span>boring but useful!</span><span class="link-subtitle">Terms of Use</span></a></li>
+        <li><a href="#privacy"><span>my daaata</span><span class="link-subtitle">Privacy Policy</span></a></li>
+        <li><a href="#gdpr"><span>love from europe</span><span class="link-subtitle">GDPR Notice</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© Gentlerain all rights reserved 2024</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
